@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>إلى حنين</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+body{margin:0}[hidden]{display:none!important}
+/* layout: one centered column, sticky tabs, one view at a time. Sapphire night and aster violet (September). */
+:root{color-scheme:dark;--bg:#111a3a;--card:#1a2552;--fg:#f3efff;--soft:#bdb6e0;--accent:#b7a1ff;--gold:#f0c66e;--line:#34407a}
+body{background:var(--bg);color:var(--fg);font-family:Tajawal,Tahoma,sans-serif;font-size:17px;line-height:2}
+.wrap{max-width:640px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px 48px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding-block:10px;z-index:11}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav a{color:var(--soft);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:2px 13px;font-size:14px}
+nav a[aria-current]{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:700}
+h1,h2{font-family:'Aref Ruqaa',serif;line-height:1.6;text-align:center;margin:20px 0 8px;text-wrap:balance}
+h1{font-size:2.8rem;color:var(--gold)}h2{font-size:2rem;color:var(--accent)}
+.center{text-align:center}
+.card{background:var(--card);border-radius:18px;padding:18px 20px;margin-block:14px}
+.card h3{margin:0;color:var(--gold);font-size:1.1rem}.card p{margin:6px 0}
+.btn{display:inline-block;background:var(--gold);color:var(--bg);border:0;border-radius:99px;padding:8px 26px;font:700 16px Tajawal,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fl{background:var(--card);border-radius:18px;padding:14px;text-align:center;line-height:1.7}
+.fl svg{width:100px;height:100px}
+.sw{height:80px;border-radius:12px;margin-bottom:8px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap" dir="rtl" lang="ar">
+<nav>
+<a href="#home">الرئيسية</a><a href="#sorry">الاعتذار</a><a href="#flowers">الورود</a><a href="#colors">الألوان</a><a href="#september">شهر ٩</a><a href="#ali">من علي</a>
+</nav>
+
+<section id="v-home" class="center">
+<div id="hero"></div>
+<h1>حنين</h1>
+<p>هذا المكان انعمل إلج وحدج.<br>بيه كلام چان لازم ينگال بهدوء، ومن القلب.</p>
+<a class="btn" href="#sorry">اقري اعتذاري</a>
+</section>
+
+<section id="v-sorry" hidden>
+<h2>آني آسف يا حنين</h2>
+<div class="card">
+<p>حنين، آني غلطت بحقج.</p>
+<p>گلتلج إن ضعف السمع يخلي صعب تلگين شريك حياة. هاي چلمة قاسية، وما چان من حقي أگولها. ولا هي صحيحة. الإنسان ما ينحب بگد ما يسمع، ينحب بقلبه وأخلاقه وروحه وضحكته.</p>
+<p>ما چان قصدي أستهزئ بيج أبد. چنت أظن إني أنصحج، بس النصيحة اللي توجع وتخلي الإنسان يشك بقيمته مو نصيحة. ونيتي ما تمسح الأذى اللي سببته چلمتي.</p>
+<p>يمكن رجعتي للچلمة أكثر من مرة، ويمكن ضوجتج بشي إنتي أصلاً ما اخترتيه. وهذا أكثر شي يأذيني من أفكر بيه.</p>
+<p>وأريدج تعرفين: آني متقبلج مثل ما إنتي، بسمعج وبكل شي بيج. مو شفقة ولا مجاملة. سمعج مو نقص يقلل من قدرج، وإنتي تستاهلين واحد يختارج وهو فخور بيج.</p>
+<p>إذا احتاجيتي أعيد الچلمة، أعيدها بكل رحابة. وإذا تحبين نحچي بالكتابة، أكتبلج. وأوعدج أنتبه لكلامي، وأسمع منج شلون تحبين ينحچي عن هالموضوع، لو ما ينحچي أصلاً.</p>
+<p>ما أطلب منج تسامحيني هسه. خذي وقتج. أي جواب منج أحترمه. بس چان لازم تعرفين إني ندمان، وإنج غالية عليّ.</p>
+<p class="center"><strong>سامحيني إذا گدر قلبج.</strong></p>
+</div>
+</section>
+
+<section id="v-flowers" hidden>
+<h2>ورود إلج</h2>
+<p class="center">دوسي على أي وردة.</p>
+<div class="grid" id="flowers"></div>
+<p class="card center" id="msg" aria-live="polite">كل وردة شايلة چلمة.</p>
+</section>
+
+<section id="v-colors" hidden>
+<h2>ألوان تشبهج</h2>
+<div class="grid">
+<div class="fl"><div class="sw" style="background:#2456c9"></div><b>أزرق ياقوتي</b><br>لون حجر أيلول، للصدق والوفاء</div>
+<div class="fl"><div class="sw" style="background:#b7a1ff"></div><b>بنفسجي</b><br>لون وردة الأستر، للرقة</div>
+<div class="fl"><div class="sw" style="background:#f4a9bd"></div><b>وردي</b><br>للحنية اللي باسمج</div>
+<div class="fl"><div class="sw" style="background:#fbf7ef"></div><b>أبيض</b><br>لبداية جديدة وصافية</div>
+</div>
+</section>
+
+<section id="v-september" hidden>
+<h2>مميزات مواليد شهر ٩</h2>
+<div class="card"><h3>قلب حنون</h3><p>ينگال عن مواليد أيلول إنهم يهتمون باللي يحبونهم حتى بأصغر التفاصيل.</p></div>
+<div class="card"><h3>ذكاء وانتباه</h3><p>يلاحظون أشياء تفوت على غيرهم.</p></div>
+<div class="card"><h3>هدوء وأناقة</h3><p>حضورهم مريح، وما يحتاجون ضجة حتى يبينون.</p></div>
+<div class="card"><h3>قوة وصبر</h3><p>يتعبون وما يستسلمون بسهولة.</p></div>
+<div class="card"><h3>وردتهم وحجرهم</h3><p>وردة الأستر ومجد الصباح، وحجرهم الياقوت الأزرق.</p></div>
+</section>
+
+<section id="v-ali" class="center" hidden>
+<h2>من طرف علي</h2>
+<div class="card">
+<p>سويت هالصفحات لأن چلمة وحدة مني أذتج، وردت أرد عليها بچلام هواي أحسن منها.</p>
+<p>الله يحفظج ويفرح قلبج، سواء سامحتيني هسه لو بعدين.</p>
+<p><strong style="font-family:'Aref Ruqaa',serif;font-size:2rem;color:var(--gold)">علي</strong></p>
+</div>
+</section>
+</div>
+<script>
+function flower(c,n){let p='';for(let i=0;i<n;i++)p+=`<ellipse cx="50" cy="26" rx="${n>10?5:13}" ry="22" fill="${c}" opacity=".9" transform="rotate(${i*360/n} 50 50)"/>`;return `<svg viewBox="0 0 100 100" aria-hidden="true">${p}<circle cx="50" cy="50" r="11" fill="#f0c66e"/></svg>`}
+document.getElementById('hero').innerHTML=flower('#b7a1ff',18);
+const list=[['أستر','#b7a1ff',18,'وردة شهرج، وإنتي أحلى منها.'],['ورد جوري','#f4a9bd',7,'آسف على كل لحظة ضوجتج بيها.'],['ياسمين','#fbf7ef',5,'قلبج أبيض، وأتمنى يسع غلطتي.'],['مجد الصباح','#6f9bff',6,'أتمنى كل صباح يجيج بفرح جديد.']];
+const box=document.getElementById('flowers');
+list.forEach(([name,c,n,m])=>{const b=document.createElement('button');b.className='fl';b.style.cssText='border:0;color:inherit;font:inherit;cursor:pointer';b.innerHTML=flower(c,n)+'<br>'+name;b.onclick=()=>document.getElementById('msg').textContent=m;box.appendChild(b)});
+function route(){const ids=['home','sorry','flowers','colors','september','ali'];let h=location.hash.slice(1);if(!ids.includes(h))h='home';ids.forEach(i=>document.getElementById('v-'+i).hidden=i!==h);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
